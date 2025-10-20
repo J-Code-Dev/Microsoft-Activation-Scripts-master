@@ -89,7 +89,6 @@ Release date: 11-Sep-2025
 </div>
 
 [1.1]: https://massgrave.dev/img/logo_github.png (GitHub)
-[1.3]: https://massgrave.dev/img/logo_gitea.png (Self-hosted Git)
 
 
 
@@ -99,4 +98,5 @@ Release date: 11-Sep-2025
 ---
 
 <p align="center">Made with Love ❤️</p>
+
 
