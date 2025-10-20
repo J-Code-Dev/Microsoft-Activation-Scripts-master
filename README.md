@@ -71,22 +71,7 @@ Release date: 11-Sep-2025
 ### [Download Original Windows & Office](https://massgrave.dev/genuine-installation-media)
 ### Homepage - [https://massgrave.dev/](https://massgrave.dev/)
 
-<div align="center">
-  
-[![1.1]][1]
-[![1.2]][2]
-[![1.3]][3]
 
-</div>
-
-<div align="center">
-  
-[![1.4]][4]
-[![1.5]][5]
-[![1.6]][6]
-[![1.7]][7]
-
-</div>
 
 [1.1]: https://massgrave.dev/img/logo_github.png (GitHub)
 
@@ -98,5 +83,6 @@ Release date: 11-Sep-2025
 ---
 
 <p align="center">Made with Love ❤️</p>
+
 
 
